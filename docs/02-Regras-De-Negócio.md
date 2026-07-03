@@ -88,4 +88,4 @@ Um usuário poderá visualizar, cadastrar, editar e excluir apenas as próprias 
 
 ## RN12 - Categorias
 
-Um usuário poderá visualizar, cadastrar, editar e excluir apenas as próprias categorias.
+Um usuário pode visualizar, cadastrar, editar e excluir apenas as próprias categorias.
